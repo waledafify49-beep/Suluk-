@@ -2,7 +2,7 @@
 # يفتح التطبيق على أندرويد من غير نت، ويتأكد إن الشاشات بتظهر ومفيش إذن إنترنت
 set -e
 pip install -q websockets pillow
-ask(){ python3 test/inspect.py "$1"; }
+ask(){ python3 test/look_inside.py "$1"; }
 pic(){ adb exec-out screencap -p > "$1.png"; python3 -c "
 from PIL import Image;import io,base64
 i=Image.open('$1.png').convert('RGB');i.thumbnail((260,560));b=io.BytesIO();i.save(b,'JPEG',quality=60);print('PIC $1 '+base64.b64encode(b.getvalue()).decode())"; }
@@ -12,7 +12,7 @@ if adb shell dumpsys package app.suluk.kids | grep -q "android.permission.INTERN
 adb shell svc wifi disable; adb shell svc data disable
 adb shell am start -W -n app.suluk.kids/.MainActivity
 sleep 15; pic first
-python3 test/inspect.py
+python3 test/look_inside.py
 sleep 4; pic first2
 [ "$(ask "!!document.querySelector('[data-w]')")" = true ] || { echo "first screen did not show"; exit 1; }
 ask "document.querySelector('[data-w=\"0\"]').click()"; sleep 3; pic home

@@ -1,4 +1,4 @@
-"""يسأل الصفحة اللي جوه التطبيق (نسخة التجربة بس) عن حالتها. python3 inspect.py [js]"""
+"""يسأل الصفحة اللي جوه التطبيق (نسخة التجربة بس) عن حالتها. python3 look_inside.py [js]"""
 import asyncio, json, re, subprocess, sys, urllib.request
 import websockets
 sh = lambda *a: subprocess.run(["adb", *a], capture_output=True, text=True).stdout
