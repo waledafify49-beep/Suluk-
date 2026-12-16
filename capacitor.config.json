@@ -1,0 +1,21 @@
+{
+ "appId": "app.suluk.kids",
+ "appName": "سلوك",
+ "webDir": "www",
+ "backgroundColor": "#2FA8F5",
+ "zoomEnabled": false,
+ "loggingBehavior": "none",
+ "android": {
+  "allowMixedContent": false
+ },
+ "ios": {
+  "contentInset": "never",
+  "scrollEnabled": true
+ },
+ "plugins": {
+  "SystemBars": {
+   "hidden": true,
+   "insetsHandling": "css"
+  }
+ }
+}

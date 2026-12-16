@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">سلوك</string>
+    <string name="title_activity_main">سلوك</string>
+    <string name="package_name">app.suluk.kids</string>
+    <string name="custom_url_scheme">app.suluk.kids</string>
+</resources>
